@@ -11,6 +11,7 @@ Simple whiteboard for math projects in VSCode
 - Easy to use
 
 #### Screenshot :
+
 ![image](img/Screenshot.png)
 
 ### Credits
